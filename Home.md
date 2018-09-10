@@ -4,7 +4,7 @@ Cordentity is a self-contained CorDapp identity service that integrates Hyperled
 
 The combination of Indy’s digital identity and the Corda platform has business applications across multiple industries. Corda provides P2P flows with flexible and configurable logic over the immutable states. Where the Indy project brings strong cryptographic instruments to operate with private data. The integrated platforms reinforce each other and allows building complicated scenarios.
 
-Reference Project – cordenity-poc-supply-chain
+Reference Project – [cordenity-poc-supply-chain](https://github.com/Luxoft/cordentity-poc-supply-chain)
 
 Use case to demonstrate the Cordentity integration in a Personalized Health Care Supply Chain. This system provides trustworthy sharing of a patients' private information and maintains extensive control of shared information.
 
